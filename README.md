@@ -1,4 +1,4 @@
-# trackman
+# TrackMan
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,4 +64,92 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TrackMan — Doppler radar launch monitors and tracking platforms for golf, baseball, football, and US football. Hardware (TrackMan 4, TrackMan iO, V3 stadium, B1 portable) plus the TrackMan Range, TrackMan 360, Virtual Golf 3, and TrackMan Golf App software stack, backed by a Cloud GraphQL API, a Range REST API, the TM4 device WebSocket protocol, and the TrackMan Baseball Data API.
+TrackMan A/S is a Danish sports-technology company (headquartered in Vedbaek, Denmark) that builds Doppler radar and optically tracked launch monitors, simulator software, and data platforms for golf, baseball, football, and US football. Its hardware lineage includes the TrackMan 4 outdoor/indoor launch monitor, TrackMan iO indoor launch monitor, the V3 stadium ball-tracking system used by every Major League Baseball club, and the portable B1 baseball launch monitor. On the software side TrackMan operates TrackMan Range (a connected driving-range platform), Virtual Golf 3 (the simulator rendering and gameplay engine), the TrackMan Golf App for performance and social play, TrackMan 360 for golf-club business operations, and a cloud data platform that aggregates measurements across products. TrackMan exposes several developer-facing surfaces — a TrackMan Cloud GraphQL API at api.golf.trackman.com/graphql for tournaments and facility data, the TrackMan Range REST API at docs.trackmanrange.com for range/bay/session integration, a device-local TM4 WebSocket protocol for receiving live shot measurements over LAN/UPnP from a TrackMan 4 unit, and the TrackMan Baseball Data API (Swagger-documented, OAuth-client + username/password) for ingesting V3 stadium and B1 portable measurements and media. The TrackMan public GitHub organization hosts internal Unity tooling rather than client SDKs, and most developer access is partner-gated through TrackMan Sports Solutions or the Golf B2B program. The commercial model is hardware sales plus tiered software subscriptions (TrackMan Range, TrackMan 360, V3 Cloud) sold direct to teams, leagues, ranges, and consumers.
+
+**Areas:** Sports · Sports Technology · Golf · Baseball · Football · Tennis · Launch Monitor · Doppler Radar · Ball Tracking · Simulator · Driving Range · Player Development
+
+## TrackMan on APIs.io
+
+Everything profiled for TrackMan is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trackman/](https://apis.io/providers/trackman/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### GraphQL (1)
+
+GraphQL schemas.
+
+- [Moved to /providers/trackman/](https://apis.io/graphqls/trackman/trackman-graphql/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trackman Domain Security](https://apis.io/security/trackman/trackman-domain-security/)
+- [Trackman Vulnerability Disclosure](https://apis.io/security/trackman/trackman-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.trackman.com)
+- [Documentation](https://tm-docs-dev.trackmangolfdev.com/)
+- [Support](https://trackmangolf.com/support)
+- [Blog](https://www.trackman.com/blog)
+- [Terms of service](https://www.trackman.com/legal/terms)
+- [Privacy policy](https://www.trackman.com/legal/privacy)
+- [GitHub](https://github.com/TrackMan)
+
+## API Evangelist rating
+
+**Kin Score 11.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 49.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 2.6 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 6.6 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trackman/](https://apis.io/providers/trackman/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TrackMan: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trackman/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
