@@ -72,22 +72,112 @@ TrackMan A/S is a Danish sports-technology company (headquartered in Vedbaek, De
 
 Everything profiled for TrackMan is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trackman/](https://apis.io/providers/trackman/)** — or go straight to one of the APIs or properties below.
 
+### APIs (75)
+
+- [TrackMan Range API](https://apis.io/apis/trackman/trackman-range-api/) — REST API for TrackMan Range platform providing range, bay, and session integration.
+- [TrackMan Account API](https://apis.io/apis/trackman/trackman-account-api/) — The Account API from TrackMan, for account.
+- [TrackMan Activities API](https://apis.io/apis/trackman/trackman-activities-api/) — The Activities API from TrackMan, for activities.
+- [TrackMan Activities Admin API](https://apis.io/apis/trackman/trackman-activitiesadmin-api/) — The ActivitiesAdmin API from TrackMan, for activitiesadmin.
+- [TrackMan App Configuration API](https://apis.io/apis/trackman/trackman-appconfiguration-api/) — The AppConfiguration API from TrackMan, for appconfiguration.
+- [TrackMan Application Layouts API](https://apis.io/apis/trackman/trackman-applicationlayouts-api/) — The ApplicationLayouts API from TrackMan, for applicationlayouts.
+- [TrackMan Applications API](https://apis.io/apis/trackman/trackman-applications-api/) — The Applications API from TrackMan, for applications.
+- [TrackMan App Properties API](https://apis.io/apis/trackman/trackman-appproperties-api/) — The AppProperties API from TrackMan, for appproperties.
+- [TrackMan Backup API](https://apis.io/apis/trackman/trackman-backup-api/) — The Backup API from TrackMan, for backup.
+- [TrackMan Booking Bays API](https://apis.io/apis/trackman/trackman-bookingbays-api/) — The BookingBays API from TrackMan, for bookingbays.
+- [TrackMan Booking Locations API](https://apis.io/apis/trackman/trackman-bookinglocations-api/) — The BookingLocations API from TrackMan, for bookinglocations.
+- [TrackMan Bookings API](https://apis.io/apis/trackman/trackman-bookings-api/) — The Bookings API from TrackMan, for bookings.
+- [TrackMan Cache Admin API](https://apis.io/apis/trackman/trackman-cacheadmin-api/) — The CacheAdmin API from TrackMan, for cacheadmin.
+- [TrackMan CloudAPI API](https://apis.io/apis/trackman/trackman-cloudapi-api-api/) — The CloudAPI Api API from TrackMan, for cloudapi api.
+- [TrackMan Clubs API](https://apis.io/apis/trackman/trackman-clubs-api/) — The Clubs API from TrackMan, for clubs.
+- [TrackMan Course Forge API](https://apis.io/apis/trackman/trackman-courseforge-api/) — The CourseForge API from TrackMan, for courseforge.
+- [TrackMan Course Metadata API](https://apis.io/apis/trackman/trackman-coursemetadata-api/) — The CourseMetadata API from TrackMan, for coursemetadata.
+- [TrackMan Course Metadata Admin API](https://apis.io/apis/trackman/trackman-coursemetadataadmin-api/) — The CourseMetadataAdmin API from TrackMan, for coursemetadataadmin.
+- [TrackMan EQM Tag API](https://apis.io/apis/trackman/trackman-eqmtag-api/) — The EQMTag API from TrackMan, for eqmtag.
+- [TrackMan Equipment API](https://apis.io/apis/trackman/trackman-equipment-api/) — The Equipment API from TrackMan, for equipment.
+- [TrackMan Facility API](https://apis.io/apis/trackman/trackman-facility-api/) — The Facility API from TrackMan, for facility.
+- [TrackMan Facility Partners API](https://apis.io/apis/trackman/trackman-facilitypartners-api/) — The FacilityPartners API from TrackMan, for facilitypartners.
+- [TrackMan File API](https://apis.io/apis/trackman/trackman-file-api/) — The File API from TrackMan, for file.
+- [TrackMan Friendships API](https://apis.io/apis/trackman/trackman-friendships-api/) — The Friendships API from TrackMan, for friendships.
+- [TrackMan Hcp API](https://apis.io/apis/trackman/trackman-hcp-api/) — The Hcp API from TrackMan, for hcp.
+- [TrackMan Health API](https://apis.io/apis/trackman/trackman-health-api/) — The Health API from TrackMan, for health.
+- [TrackMan Heartbeats API](https://apis.io/apis/trackman/trackman-heartbeats-api/) — The Heartbeats API from TrackMan, for heartbeats.
+- [TrackMan Kiosk Apps API](https://apis.io/apis/trackman/trackman-kioskapps-api/) — The KioskApps API from TrackMan, for kioskapps.
+- [TrackMan Layouts API](https://apis.io/apis/trackman/trackman-layouts-api/) — The Layouts API from TrackMan, for layouts.
+- [TrackMan Leaderboard API](https://apis.io/apis/trackman/trackman-leaderboard-api/) — The Leaderboard API from TrackMan, for leaderboard.
+- [TrackMan League API](https://apis.io/apis/trackman/trackman-league-api/) — The League API from TrackMan, for league.
+- [TrackMan License API](https://apis.io/apis/trackman/trackman-license-api/) — The License API from TrackMan, for license.
+- [TrackMan License Resource API](https://apis.io/apis/trackman/trackman-licenseresource-api/) — The LicenseResource API from TrackMan, for licenseresource.
+- [TrackMan Locations Hardware API](https://apis.io/apis/trackman/trackman-locationshardware-api/) — The LocationsHardware API from TrackMan, for locationshardware.
+- [TrackMan Locize API](https://apis.io/apis/trackman/trackman-locize-api/) — The Locize API from TrackMan, for locize.
+- [TrackMan Lucra API](https://apis.io/apis/trackman/trackman-lucra-api/) — The Lucra API from TrackMan, for lucra.
+- [TrackMan Mailchimp Webhook API](https://apis.io/apis/trackman/trackman-mailchimpwebhook-api/) — The MailchimpWebhook API from TrackMan, for mailchimpwebhook.
+- [TrackMan Memberships API](https://apis.io/apis/trackman/trackman-memberships-api/) — The Memberships API from TrackMan, for memberships.
+- [TrackMan Model Swing API](https://apis.io/apis/trackman/trackman-modelswing-api/) — The ModelSwing API from TrackMan, for modelswing.
+- [TrackMan Net Notification API](https://apis.io/apis/trackman/trackman-netnotification-api/) — The NetNotification API from TrackMan, for netnotification.
+- [TrackMan Partners API](https://apis.io/apis/trackman/trackman-partners-api/) — The Partners API from TrackMan, for partners.
+- [TrackMan Performance Test Resources API](https://apis.io/apis/trackman/trackman-performancetestresources-api/) — The PerformanceTestResources API from TrackMan, for performancetestresources.
+- [TrackMan Person Data API](https://apis.io/apis/trackman/trackman-persondata-api/) — The PersonData API from TrackMan, for persondata.
+- [TrackMan Pin Code API](https://apis.io/apis/trackman/trackman-pincode-api/) — The PinCode API from TrackMan, for pincode.
+- [TrackMan Planned Round Resources API](https://apis.io/apis/trackman/trackman-plannedroundresources-api/) — The PlannedRoundResources API from TrackMan, for plannedroundresources.
+- [TrackMan Player Activities Admin API](https://apis.io/apis/trackman/trackman-playeractivitiesadmin-api/) — The PlayerActivitiesAdmin API from TrackMan, for playeractivitiesadmin.
+- [TrackMan Player Activity Resources API](https://apis.io/apis/trackman/trackman-playeractivityresources-api/) — The PlayerActivityResources API from TrackMan, for playeractivityresources.
+- [TrackMan Pro App API](https://apis.io/apis/trackman/trackman-proapp-api/) — The ProApp API from TrackMan, for proapp.
+- [TrackMan Products API](https://apis.io/apis/trackman/trackman-products-api/) — The Products API from TrackMan, for products.
+- [TrackMan Recorded Hole API](https://apis.io/apis/trackman/trackman-recordedhole-api/) — The RecordedHole API from TrackMan, for recordedhole.
+- [TrackMan Redirect API](https://apis.io/apis/trackman/trackman-redirect-api/) — The Redirect API from TrackMan, for redirect.
+- [TrackMan Remote API](https://apis.io/apis/trackman/trackman-remote-api/) — The Remote API from TrackMan, for remote.
+- [TrackMan Scorecard Admin API](https://apis.io/apis/trackman/trackman-scorecardadmin-api/) — The ScorecardAdmin API from TrackMan, for scorecardadmin.
+- [TrackMan Scorecards API](https://apis.io/apis/trackman/trackman-scorecards-api/) — The Scorecards API from TrackMan, for scorecards.
+- [TrackMan Service Bus Admin API](https://apis.io/apis/trackman/trackman-servicebusadmin-api/) — The ServiceBusAdmin API from TrackMan, for servicebusadmin.
+- [TrackMan Signal R API](https://apis.io/apis/trackman/trackman-signalr-api/) — The SignalR API from TrackMan, for signalr.
+- [TrackMan Sites API](https://apis.io/apis/trackman/trackman-sites-api/) — The Sites API from TrackMan, for sites.
+- [TrackMan Sites Calculations API](https://apis.io/apis/trackman/trackman-sitescalculations-api/) — The SitesCalculations API from TrackMan, for sitescalculations.
+- [TrackMan Site Users API](https://apis.io/apis/trackman/trackman-siteusers-api/) — The SiteUsers API from TrackMan, for siteusers.
+- [TrackMan Strokes API](https://apis.io/apis/trackman/trackman-strokes-api/) — The Strokes API from TrackMan, for strokes.
+- [TrackMan System API](https://apis.io/apis/trackman/trackman-system-api/) — The System API from TrackMan, for system.
+- [TrackMan Tournament API](https://apis.io/apis/trackman/trackman-tournament-api/) — The Tournament API from TrackMan, for tournament.
+- [TrackMan Tournament Admin API](https://apis.io/apis/trackman/trackman-tournamentadmin-api/) — The TournamentAdmin API from TrackMan, for tournamentadmin.
+- [TrackMan Tournament Invitation API](https://apis.io/apis/trackman/trackman-tournamentinvitation-api/) — The TournamentInvitation API from TrackMan, for tournamentinvitation.
+- [TrackMan Tournament Resources API](https://apis.io/apis/trackman/trackman-tournamentresources-api/) — The TournamentResources API from TrackMan, for tournamentresources.
+- [TrackMan Track Man Product Admin API](https://apis.io/apis/trackman/trackman-trackmanproductadmin-api/) — The TrackManProductAdmin API from TrackMan, for trackmanproductadmin.
+- [TrackMan Utility API](https://apis.io/apis/trackman/trackman-utility-api/) — The Utility API from TrackMan, for utility.
+- [TrackMan Virtual Golf API](https://apis.io/apis/trackman/trackman-virtualgolf-api/) — The VirtualGolf API from TrackMan, for virtualgolf.
+- [TrackMan Virtual Golf Course Performance API](https://apis.io/apis/trackman/trackman-virtualgolfcourseperformance-api/) — The VirtualGolfCoursePerformance API from TrackMan, for virtualgolfcourseperformance.
+- [TrackMan Virtual Golf Range Courses API](https://apis.io/apis/trackman/trackman-virtualgolfrangecourses-api/) — The VirtualGolfRangeCourses API from TrackMan, for virtualgolfrangecourses.
+- [TrackMan Virtual Golf Range Courses Configuration API](https://apis.io/apis/trackman/trackman-virtualgolfrangecoursesconfiguration-api/) — The VirtualGolfRangeCoursesConfiguration API from TrackMan, for virtualgolfrangecoursesconfiguration.
+- [TrackMan Well Known File API](https://apis.io/apis/trackman/trackman-wellknownfile-api/) — The WellKnownFile API from TrackMan, for wellknownfile.
+- [TrackMan Workflow Definitions API](https://apis.io/apis/trackman/trackman-workflowdefinitions-api/) — The WorkflowDefinitions API from TrackMan, for workflowdefinitions.
+- [TrackMan Payment Service API](https://apis.io/apis/trackman/trackman-payment-service-api/) — The Payment Service API from TrackMan, for payment service.
+- [TrackMan Workflow Instances API](https://apis.io/apis/trackman/trackman-workflow-instances-api/) — The Workflow Instances API from TrackMan, for workflow instances.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### Agentic access (1)
 
-GraphQL schemas.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Moved to /providers/trackman/](https://apis.io/graphqls/trackman/trackman-graphql/)
+- [TrackMan Agentic Access](https://apis.io/agentic-access/trackman/trackman-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trackman Context](https://apis.io/jsonld/trackman/trackman-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TrackMan API Rules](https://apis.io/rules/trackman/trackman-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Trackman Domain Security](https://apis.io/security/trackman/trackman-domain-security/)
-- [Trackman Vulnerability Disclosure](https://apis.io/security/trackman/trackman-vulnerability-disclosure/)
+- [TrackMan Domain Security](https://apis.io/security/trackman/trackman-domain-security/)
+- [TrackMan Vulnerability Disclosure](https://apis.io/security/trackman/trackman-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -95,24 +185,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.trackman.com)
 - [Documentation](https://tm-docs-dev.trackmangolfdev.com/)
+- [Getting started](https://www.trackman.com/golf/range/getting-started)
 - [Support](https://trackmangolf.com/support)
 - [Blog](https://www.trackman.com/blog)
-- [Terms of service](https://www.trackman.com/legal/terms)
-- [Privacy policy](https://www.trackman.com/legal/privacy)
+- [Terms of service](https://www.trackman.com/legal/terms-and-conditions)
+- [Privacy policy](https://www.trackman.com/legal/privacy-policy)
 - [GitHub](https://github.com/TrackMan)
 
 ## API Evangelist rating
 
-**Kin Score 11.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 14.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 49.1 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 6.6 |
+| Access clarity | 10.6 |
 
 **Agent readiness 0.0** — human-only
 
@@ -137,6 +228,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
