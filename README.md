@@ -160,6 +160,37 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [TrackMan Agentic Access](https://apis.io/agentic-access/trackman/trackman-agentic-access/)
 
+#### JSON Schema (118)
+
+The data models the API reads and writes.
+
+- [CloudApi.Persistence.Activities.ProcessDeadLetterQueueMessagesRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-activities-process-dead-letter-queue-messages-request/)
+- [CloudApi.Persistence.Activities.ReprocessActivitiesRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-activities-reprocess-activities-request/)
+- [CloudApi.Persistence.ApplicationLayout.Models.ApplicationLayout](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-application-layout-models-application-layout/)
+- [CloudApi.Persistence.ApplicationLayout.Models.ApplicationLayoutModel](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-application-layout-models-application-layout-model/)
+- [CloudApi.Persistence.ApplicationProperties.Models.ApplicationPropertyResponse](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-application-properties-models-application-property-response/)
+- [CloudApi.Persistence.EQMTag.GetEQMTagsRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-eqmtag-get-eqmtags-request/)
+- [CloudApi.Persistence.EQMTag.UpdateEqmTagsRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-eqmtag-update-eqm-tags-request/)
+- [CloudApi.Persistence.Equipment.Club](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-equipment-club/)
+- [CloudApi.Persistence.Equipment.Requests.CreateClubRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-equipment-requests-create-club-request/)
+- [CloudApi.Persistence.FacilityManagement.Locations.Hardware.Models.LocationsHardware](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-locations-hardware-models-locations-hardware/)
+- [CloudApi.Persistence.FacilityManagement.Locations.Hardware.Models.Requests.CreateLocationsHardwareRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-locations-hardware-models-requests-create-locations-hardware-request/)
+- [CloudApi.Persistence.FacilityManagement.Locations.Location](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-locations-location/)
+- [CloudApi.Persistence.FacilityManagement.Partners.FacilityPartnerInfo](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-partners-facility-partner-info/)
+- [CloudApi.Persistence.FacilityManagement.Scorecard.VirtualGolf2.UpdatedScorecard](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-scorecard-virtual-golf2-updated-scorecard/)
+- [CloudApi.Persistence.FacilityManagement.VirtualGolf.Hcp.HcpRecord](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-virtual-golf-hcp-hcp-record/)
+- [CloudApi.Persistence.FacilityManagement.VirtualGolf.Hcp.UpdatePlayerHcpCommandResult](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-virtual-golf-hcp-update-player-hcp-command-result/)
+- [CloudApi.Persistence.FacilityManagement.VirtualGolf.Hcp.UpdateScorecardsHcpCommandResult](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-virtual-golf-hcp-update-scorecards-hcp-command-result/)
+- [CloudApi.Persistence.FacilityManagement.VirtualGolf.Layouts.Layout](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-virtual-golf-layouts-layout/)
+- [CloudApi.Persistence.FacilityManagement.WebHooks.WebHook](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-facility-management-web-hooks-web-hook/)
+- [CloudApi.Persistence.Leagues.Leaderboards.UpdateLeagueEventLeaderboardsResult](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-leagues-leaderboards-update-league-event-leaderboards-result/)
+- [CloudApi.Persistence.Licenses.CourseResourceData](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-licenses-course-resource-data/)
+- [CloudApi.Persistence.Licenses.Models.BulkCreateLicensesRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-licenses-models-bulk-create-licenses-request/)
+- [CloudApi.Persistence.Licenses.Models.CreateLicenseRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-licenses-models-create-license-request/)
+- [CloudApi.Persistence.Licenses.Models.NavisionUpdateLicenseRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-licenses-models-navision-update-license-request/)
+- [CloudApi.Persistence.Licenses.Models.ProductInfoRequest](https://apis.io/schemas/trackman/trackman-cloud-api-persistence-licenses-models-product-info-request/)
+- …and 93 more published on APIs.io
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
